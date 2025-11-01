@@ -12,7 +12,7 @@ export function HeroSection() {
               Innovate. Captivate. Dominate.
             </h1>
             <p className="max-w-3xl mx-auto text-lg md:text-xl text-violet-200 mb-8 animate-fade-in-up animation-delay-300">
-              ProdigiTech Digital is your partner in navigating the digital landscape. We craft bespoke strategies and solutions that drive growth, engagement, and success.
+              Prodigittech is your partner in navigating the digital landscape. We craft bespoke strategies and solutions that drive growth, engagement, and success.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4 animate-fade-in-up animation-delay-600">
               <Button asChild size="lg" className="bg-white text-primary hover:bg-gray-200 rounded-full shadow-lg transition-transform transform hover:scale-105">

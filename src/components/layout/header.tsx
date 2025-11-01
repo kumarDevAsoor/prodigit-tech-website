@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const navLinks = [
+  { href: '/', label: 'Home' },
   { href: '#services', label: 'Services' },
   { href: '#work', label: 'Work' },
   { href: '#careers', label: 'Careers' },
@@ -22,7 +23,7 @@ export function Header() {
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Rocket className="h-6 w-6 text-primary" />
-            <span className="font-bold inline-block font-headline">ProdigiTech Digital</span>
+            <span className="font-bold inline-block font-headline">Prodigittech</span>
           </Link>
         </div>
 
@@ -57,7 +58,7 @@ export function Header() {
                 <div className="flex justify-between items-center border-b pb-4">
                   <Link href="/" className="flex items-center space-x-2" onClick={() => setSheetOpen(false)}>
                     <Rocket className="h-6 w-6 text-primary" />
-                    <span className="font-bold font-headline">ProdigiTech Digital</span>
+                    <span className="font-bold font-headline">Prodigittech</span>
                   </Link>
                   <Button variant="ghost" size="icon" onClick={() => setSheetOpen(false)}>
                     <X className="h-6 w-6" />

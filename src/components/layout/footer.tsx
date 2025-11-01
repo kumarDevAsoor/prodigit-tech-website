@@ -9,7 +9,7 @@ export function Footer() {
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
               <Rocket className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold font-headline">ProdigiTech Digital</span>
+              <span className="text-xl font-bold font-headline">Prodigittech</span>
             </Link>
             <p className="text-sm text-muted-foreground">Driving digital excellence and innovation for businesses worldwide.</p>
             <div className="flex space-x-4">
@@ -22,6 +22,7 @@ export function Footer() {
           <div>
             <h3 className="text-sm font-semibold uppercase tracking-wider text-secondary-foreground">Navigation</h3>
             <ul className="mt-4 space-y-2">
+              <li><Link href="/" className="text-sm text-muted-foreground hover:text-primary">Home</Link></li>
               <li><Link href="#services" className="text-sm text-muted-foreground hover:text-primary">Services</Link></li>
               <li><Link href="#work" className="text-sm text-muted-foreground hover:text-primary">Work</Link></li>
               <li><Link href="#careers" className="text-sm text-muted-foreground hover:text-primary">Careers</Link></li>
@@ -47,7 +48,7 @@ export function Footer() {
 
         </div>
         <div className="mt-12 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} ProdigiTech Digital. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Prodigittech. All rights reserved.</p>
         </div>
       </div>
     </footer>
