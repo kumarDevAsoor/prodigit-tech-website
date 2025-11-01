@@ -7,6 +7,7 @@ import { PortfolioSection } from '@/components/sections/portfolio-section';
 import { CareersSection } from '@/components/sections/careers-section';
 import { BlogSection } from '@/components/sections/blog-section';
 import { ContactSection } from '@/components/sections/contact-section';
+import { TestimonialsSection } from '@/components/sections/testimonials-section';
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
         <ServicesSection />
         <PortfolioSection />
         <ClientsSection />
+        <TestimonialsSection />
         <BlogSection />
         <CareersSection />
         <ContactSection />
