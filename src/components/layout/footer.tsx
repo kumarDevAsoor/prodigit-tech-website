@@ -9,7 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Image src="/logo.svg" alt="prodigit logo" width={128} height={32} />
+              <Image src="/logo.svg" alt="prodigit logo" width={140} height={35} />
             </Link>
             <p className="text-sm text-muted-foreground">Driving digital excellence and innovation for businesses worldwide.</p>
             <div className="flex space-x-4">
