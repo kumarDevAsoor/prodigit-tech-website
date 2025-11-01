@@ -5,7 +5,6 @@ import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import Image from 'next/image';
 
 const navLinks = [
   { href: '/', label: 'Home' },
@@ -22,7 +21,7 @@ export function Header() {
       <div className="container flex h-14 max-w-screen-2xl items-center">
         <div className="mr-4 flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Image src="/logo.svg" alt="prodigit logo" width={100} height={28} />
+             <span className="font-bold text-lg">ProDigitTech</span>
           </Link>
         </div>
 
@@ -56,7 +55,7 @@ export function Header() {
               <div className="flex flex-col h-full">
                 <div className="flex justify-between items-center border-b pb-4">
                   <Link href="/" className="flex items-center space-x-2" onClick={() => setSheetOpen(false)}>
-                    <Image src="/logo.svg" alt="prodigit logo" width={100} height={28} />
+                    <span className="font-bold text-lg">ProDigitTech</span>
                   </Link>
                   <Button variant="ghost" size="icon" onClick={() => setSheetOpen(false)}>
                     <X className="h-6 w-6" />
