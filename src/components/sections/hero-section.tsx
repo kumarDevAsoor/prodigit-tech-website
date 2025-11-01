@@ -2,6 +2,15 @@
 
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { Search, Megaphone, PenTool, Code, TrendingUp, Users } from 'lucide-react';
+
+const AnimatedIcon = ({ icon, className, style }: { icon: React.ReactNode, className?: string, style?: React.CSSProperties }) => {
+    return (
+        <div className={`absolute text-white/20 animate-float ${className}`} style={style}>
+            {icon}
+        </div>
+    )
+}
 
 export function HeroSection() {
   return (
@@ -25,11 +34,13 @@ export function HeroSection() {
         </div>
       </div>
 
-       {/* Animated Shapes */}
-      <div className="absolute -top-20 -left-20 w-32 h-32 bg-white/10 rounded-full animate-float z-0" style={{ animationDelay: '0s' }}></div>
-      <div className="absolute -bottom-20 -right-20 w-40 h-40 bg-white/10 rounded-full animate-float z-0" style={{ animationDelay: '2s' }}></div>
-      <div className="absolute top-1/2 -right-40 w-24 h-24 bg-white/10 rounded-full animate-float z-0" style={{ animationDelay: '4s' }}></div>
-      <div className="absolute bottom-1/4 -left-32 w-24 h-24 bg-white/10 rounded-full animate-float z-0" style={{ animationDelay: '6s' }}></div>
+       {/* Animated Service Icons */}
+      <AnimatedIcon icon={<Search size={48} />} className="top-1/4 left-10" style={{ animationDelay: '0s' }} />
+      <AnimatedIcon icon={<Megaphone size={56} />} className="top-10 right-1/4" style={{ animationDelay: '1s' }} />
+      <AnimatedIcon icon={<PenTool size={40} />} className="top-3/4 right-12" style={{ animationDelay: '2s' }} />
+      <AnimatedIcon icon={<Code size={64} />} className="bottom-10 left-1/3" style={{ animationDelay: '3s' }} />
+      <AnimatedIcon icon={<TrendingUp size={52} />} className="bottom-1/2 right-1/3" style={{ animationDelay: '4s' }} />
+      <AnimatedIcon icon={<Users size={48} />} className="bottom-1/4 left-24" style={{ animationDelay: '5s' }} />
 
 
       <style jsx>{`
