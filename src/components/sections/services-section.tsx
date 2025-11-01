@@ -3,32 +3,32 @@ import { Megaphone, Code, TrendingUp, PenTool, Search, Users } from 'lucide-reac
 
 const services = [
   {
-    icon: <Search className="h-10 w-10 text-primary" />,
+    icon: <Search className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'SEO & SEM',
     description: 'Boost your visibility and rank higher on search engines with our data-driven SEO and SEM strategies.',
   },
   {
-    icon: <Megaphone className="h-10 w-10 text-primary" />,
+    icon: <Megaphone className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Social Media Marketing',
     description: 'Engage your audience and build your brand presence across all major social media platforms.',
   },
   {
-    icon: <PenTool className="h-10 w-10 text-primary" />,
+    icon: <PenTool className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Content Creation',
     description: 'From compelling blog posts to captivating videos, we create content that tells your story and converts.',
   },
   {
-    icon: <Code className="h-10 w-10 text-primary" />,
+    icon: <Code className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Web Development',
     description: 'We design and build beautiful, responsive, and high-performing websites that deliver exceptional user experiences.',
   },
   {
-    icon: <TrendingUp className="h-10 w-10 text-primary" />,
+    icon: <TrendingUp className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Analytics & Data',
     description: 'Make informed decisions with our in-depth analytics and data reporting services.',
   },
   {
-    icon: <Users className="h-10 w-10 text-primary" />,
+    icon: <Users className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
     title: 'Community Management',
     description: 'Foster a loyal community around your brand with our expert community management services.',
   },
@@ -46,13 +46,13 @@ export function ServicesSection() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service, index) => (
-            <Card key={index} className="text-center flex flex-col items-center hover:shadow-xl transition-shadow duration-300 rounded-lg">
+            <Card key={index} className="group text-center flex flex-col items-center hover:bg-primary hover:text-primary-foreground transition-all duration-300 rounded-lg transform hover:-translate-y-2 hover:shadow-2xl border">
               <CardHeader className="pt-8">
                 {service.icon}
               </CardHeader>
               <CardContent className="flex flex-col flex-grow items-center">
                 <CardTitle className="mb-2 font-headline">{service.title}</CardTitle>
-                <p className="text-muted-foreground">{service.description}</p>
+                <p className="text-muted-foreground group-hover:text-violet-200 transition-colors duration-300">{service.description}</p>
               </CardContent>
             </Card>
           ))}

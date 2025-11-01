@@ -11,7 +11,6 @@ const navLinks = [
   { href: '#services', label: 'Services' },
   { href: '#work', label: 'Work' },
   { href: '#careers', label: 'Careers' },
-  { href: '#blog', label: 'Blog' },
 ];
 
 export function Header() {
