@@ -1,4 +1,4 @@
-import { Twitter, Linkedin, Instagram } from 'lucide-react';
+import { Twitter, Linkedin, Instagram, Rocket } from 'lucide-react';
 import Link from 'next/link';
 
 export function Footer() {
@@ -8,6 +8,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
+              <Rocket className="h-6 w-6 text-primary" />
               <span className="font-bold text-xl">ProDigitTech</span>
             </Link>
             <p className="text-sm text-muted-foreground">Driving digital excellence and innovation for businesses worldwide.</p>
