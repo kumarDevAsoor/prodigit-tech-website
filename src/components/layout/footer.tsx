@@ -1,5 +1,6 @@
-import { Rocket, Twitter, Linkedin, Instagram } from 'lucide-react';
+import { Twitter, Linkedin, Instagram } from 'lucide-react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export function Footer() {
   return (
@@ -8,8 +9,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           <div className="space-y-4">
             <Link href="/" className="flex items-center space-x-2">
-              <Rocket className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold font-headline">Prodigittech</span>
+              <Image src="/logo.svg" alt="prodigit logo" width={128} height={32} />
             </Link>
             <p className="text-sm text-muted-foreground">Driving digital excellence and innovation for businesses worldwide.</p>
             <div className="flex space-x-4">
@@ -47,7 +47,7 @@ export function Footer() {
 
         </div>
         <div className="mt-12 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Prodigittech. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} prodigit. All rights reserved.</p>
         </div>
       </div>
     </footer>

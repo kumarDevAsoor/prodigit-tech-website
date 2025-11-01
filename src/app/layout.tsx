@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Prodigittech',
+  title: 'prodigit',
   description: 'Driving digital excellence and innovation.',
 };
 
