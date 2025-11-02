@@ -13,10 +13,10 @@ export function AboutSection() {
           <div className="space-y-6">
             <h2 className="text-3xl md:text-4xl font-bold font-headline tracking-tight">About ProDigitTech</h2>
             <p className="text-lg text-muted-foreground">
-              We are a passionate team of digital experts dedicated to helping businesses thrive in the online world. Our mission is to deliver innovative and results-driven solutions that exceed expectations.
+              A young-professionals running digital campaign, elevates your brand into digital cosmos. We provide you organic reach to your profile and takes your company to next level. We believe that every brand has a story to tell, and we are here to help you amplify that story through powerful digital strategies. We are more than just a team of creative professionals who are passionate about propelling your success in the digital realm. With a rich background in Digital Marketing and development, we have honed our skills and expertise over years of dedicated practice.
             </p>
             <p className="text-muted-foreground">
-              From cutting-edge web development to strategic digital marketing, we combine creativity with technology to build brands and drive growth. We believe in partnership, transparency, and a commitment to excellence.
+              Pro Digit Tech is a dynamic digital marketing agency creating a gateway to online success for businesses. Our agency is at the forefront of the digital revolution, offering comprehensive solutions tailored to your business objectives. With a team of experienced strategists, creative minds, and tech-savvy professionals, we specialize in driving targeted traffic, increasing brand visibility, and maximizing conversions. From search engine optimization (SEO) and social media marketing to content creation and website development, we leverage cutting-edge tools and industry best practices to ensure your online presence thrives. Done projects around India, UAE, USA and Saudi.
             </p>
             <Button asChild size="lg" className="rounded-full">
               <Link href="#contact">Learn More</Link>
