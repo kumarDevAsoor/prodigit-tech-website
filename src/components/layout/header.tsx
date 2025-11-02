@@ -14,21 +14,7 @@ const navLinks = [
 ];
 
 const Logo = () => (
-  <svg width="80" height="30" viewBox="0 0 80 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="lineGradient" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stopColor="#D946EF" />
-        <stop offset="100%" stopColor="#A78BFA" />
-      </linearGradient>
-    </defs>
-    <text x="0" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="bold" fill="#1E1B4B">
-      pro
-    </text>
-    <rect x="0" y="25" width="18" height="2" fill="url(#lineGradient)" />
-    <text x="22" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="normal" fill="#1E1B4B" letterSpacing="0.05em">
-      -DIGIT
-    </text>
-  </svg>
+    <span className="font-bold text-xl text-gray-800 tracking-tight">ProDigit Tech</span>
 );
 
 

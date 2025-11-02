@@ -2,21 +2,7 @@ import { Twitter, Linkedin, Instagram } from 'lucide-react';
 import Link from 'next/link';
 
 const Logo = () => (
-  <svg width="80" height="32" viewBox="0 0 80 30" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="lineGradientFooter" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stopColor="#D946EF" />
-        <stop offset="100%" stopColor="#A78BFA" />
-      </linearGradient>
-    </defs>
-    <text x="0" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="bold" fill="#1E1B4B">
-      pro
-    </text>
-    <rect x="0" y="25" width="18" height="2" fill="url(#lineGradientFooter)" />
-    <text x="22" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="normal" fill="#1E1B4B" letterSpacing="0.05em">
-      -DIGIT
-    </text>
-  </svg>
+    <span className="font-bold text-xl text-gray-800 tracking-tight">ProDigit Tech</span>
 );
 
 
@@ -65,7 +51,7 @@ export function Footer() {
 
         </div>
         <div className="mt-12 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} Pro-Digit. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} ProDigit Tech. All rights reserved.</p>
         </div>
       </div>
     </footer>
