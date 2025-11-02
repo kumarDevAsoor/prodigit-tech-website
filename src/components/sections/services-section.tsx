@@ -1,36 +1,51 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Megaphone, Code, TrendingUp, PenTool, Search, Users } from 'lucide-react';
+import { Lightbulb, Code, Megaphone, PenTool, Smartphone, Camera, Package, Clapperboard, Target } from 'lucide-react';
 
 const services = [
   {
-    icon: <Search className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
-    title: 'SEO & SEM',
-    description: 'Boost your visibility and rank higher on search engines with our data-driven SEO and SEM strategies.',
-  },
-  {
-    icon: <Megaphone className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
-    title: 'Social Media Marketing',
-    description: 'Engage your audience and build your brand presence across all major social media platforms.',
-  },
-  {
-    icon: <PenTool className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
-    title: 'Content Creation',
-    description: 'From compelling blog posts to captivating videos, we create content that tells your story and converts.',
+    icon: <Lightbulb className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'Branding',
+    description: 'We craft unique brand identities that resonate with your audience and stand out in the market.',
   },
   {
     icon: <Code className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
-    title: 'Web Development',
-    description: 'We design and build beautiful, responsive, and high-performing websites that deliver exceptional user experiences.',
+    title: 'Web Design & Development',
+    description: 'We build beautiful, responsive websites with a focus on UI/UX to deliver great user experiences.',
   },
   {
-    icon: <TrendingUp className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
-    title: 'Analytics & Data',
-    description: 'Make informed decisions with our in-depth analytics and data reporting services.',
+    icon: <Megaphone className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'Digital Marketing',
+    description: 'Our digital marketing strategies drive traffic, boost visibility, and maximize conversions.',
   },
   {
-    icon: <Users className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
-    title: 'Community Management',
-    description: 'Foster a loyal community around your brand with our expert community management services.',
+    icon: <PenTool className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'Graphic Design',
+    description: 'From logos to marketing materials, our designs capture attention and communicate your message.',
+  },
+  {
+    icon: <Smartphone className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'App Design & Development',
+    description: 'We create intuitive and powerful mobile applications for both iOS and Android platforms.',
+  },
+  {
+    icon: <Camera className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'Photoshoot & Videography',
+    description: 'High-quality visual content to showcase your products and tell your brand\'s story.',
+  },
+  {
+    icon: <Package className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'Package Designs',
+    description: 'Creative and attractive packaging that makes your product leap off the shelves.',
+  },
+  {
+    icon: <Clapperboard className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'Motion Graphics',
+    description: 'Engaging animations and motion graphics to bring your brand\'s narrative to life.',
+  },
+  {
+    icon: <Target className="h-10 w-10 text-primary group-hover:text-white transition-colors duration-300" />,
+    title: 'Ad Campaign & CGs',
+    description: 'Compelling ad campaigns and computer graphics that captivate and convert.',
   },
 ];
 
