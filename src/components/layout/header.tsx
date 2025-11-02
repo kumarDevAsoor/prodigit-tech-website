@@ -8,9 +8,9 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 
 const navLinks = [
   { href: '/', label: 'Home' },
+  { href: '#about', label: 'About Us' },
   { href: '#services', label: 'Services' },
   { href: '#work', label: 'Work' },
-  { href: '#careers', label: 'Careers' },
 ];
 
 export function Header() {

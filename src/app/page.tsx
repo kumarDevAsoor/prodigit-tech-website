@@ -4,7 +4,7 @@ import { HeroSection } from '@/components/sections/hero-section';
 import { ServicesSection } from '@/components/sections/services-section';
 import { ClientsSection } from '@/components/sections/clients-section';
 import { PortfolioSection } from '@/components/sections/portfolio-section';
-import { CareersSection } from '@/components/sections/careers-section';
+import { AboutSection } from '@/components/sections/about-section';
 import { ContactSection } from '@/components/sections/contact-section';
 import { TestimonialsSection } from '@/components/sections/testimonials-section';
 
@@ -14,11 +14,11 @@ export default function Home() {
       <Header />
       <main className="flex-grow">
         <HeroSection />
+        <AboutSection />
         <ServicesSection />
         <PortfolioSection />
         <ClientsSection />
         <TestimonialsSection />
-        <CareersSection />
         <ContactSection />
       </main>
       <Footer />
