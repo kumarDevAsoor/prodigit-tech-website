@@ -14,26 +14,18 @@ const navLinks = [
 ];
 
 const Logo = () => (
-  <svg width="120" height="30" viewBox="0 0 130 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <svg width="80" height="30" viewBox="0 0 80 30" fill="none" xmlns="http://www.w3.org/2000/svg">
     <defs>
-      <linearGradient id="logoGradient" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0%" stopColor="#C026D3" />
-        <stop offset="100%" stopColor="#7C3AED" />
-      </linearGradient>
       <linearGradient id="lineGradient" x1="0" y1="0" x2="1" y2="0">
         <stop offset="0%" stopColor="#D946EF" />
         <stop offset="100%" stopColor="#A78BFA" />
       </linearGradient>
     </defs>
-    <path
-      d="M23.6,15c0,5.2-4.2,9.4-9.4,9.4s-9.4-4.2-9.4-9.4c0-5.2,4.2-9.4,9.4-9.4S23.6,9.8,23.6,15z M30.8,15c0,5.2,4.2,9.4,9.4,9.4 s9.4-4.2,9.4-9.4s-4.2-9.4-9.4-9.4S30.8,9.8,30.8,15z"
-      fill="url(#logoGradient)"
-    />
-    <text x="56" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="bold" fill="#1E1B4B">
+    <text x="0" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="bold" fill="#1E1B4B">
       pro
     </text>
-    <rect x="56" y="25" width="18" height="2" fill="url(#lineGradient)" />
-    <text x="78" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="normal" fill="#1E1B4B" letterSpacing="0.05em">
+    <rect x="0" y="25" width="18" height="2" fill="url(#lineGradient)" />
+    <text x="22" y="22" fontFamily="Poppins, sans-serif" fontSize="18" fontWeight="normal" fill="#1E1B4B" letterSpacing="0.05em">
       -DIGIT
     </text>
   </svg>
