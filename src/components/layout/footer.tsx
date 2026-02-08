@@ -45,7 +45,7 @@ export function Footer() {
             <h3 className="text-sm font-semibold uppercase tracking-wider text-secondary-foreground">Contact</h3>
             <ul className="mt-4 space-y-2 text-sm text-muted-foreground">
               <li>contact@prodigitech.digital</li>
-              <li>New York, NY</li>
+              <li>Madurai</li>
             </ul>
           </div>
 
